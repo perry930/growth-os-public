@@ -1,0 +1,30 @@
+{
+  "name": "career-growth-os",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A personal career operating system for managing job opportunities, execution, learning, reflection, and AI-assisted career decisions.",
+  "scripts": {
+    "dev": "node node_modules/.bin/vite --port 5173 --host 0.0.0.0",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.24.0",
+    "mammoth": "^1.12.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.18.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.5.3",
+    "docx": "^9.7.1",
+    "oxlint": "^1.71.0",
+    "tailwindcss": "^3.4.19",
+    "vite": "^6.4.3"
+  },
+  "license": "MIT"
+}
